@@ -1,5 +1,5 @@
 ---
-title: "MP3를 악보로 만들다가, AI에게 일을 맡기는 방법을 다시 배웠습니다"
+title: "AI Agent 들과 MP3로 악보 만들기"
 date: 2026-11-18
 categories: [ai, dev-tools]
 ---
@@ -174,3 +174,9 @@ Claude가 만든 것은 Codex가, Codex가 만든 것은 Claude가 검토하게 
 그래도 이번에는 무엇을 스킬에 남겨야 하는지 조금 더 분명해졌습니다. “정확하게”, “자연스럽게”, “연주 가능하게”라는 수치로 평가하기 모호한 말들은 회차를 거듭할수록 사라지고 기타 음높이와 시작 시각, 음 길이, 악보 기호를 확정본과 대조해 지침을 고친 결과를 확인했습니다.
 
 스킬과 이번 개선 내용은 [저장소](https://github.com/urunimi/skills/tree/main/skills/band-score)와 [개선 PR](https://github.com/urunimi/skills/pull/3)에 공개했습니다. 모델 실행 환경과 악보 도구가 필요하고, 불확실한 구간은 여전히 사람이 들어봐야 합니다. 대신 다음 곡에서는 같은 실수를 설명하는 데 쓰는 시간을 줄일 수 있기를 기대합니다.
+
+## MIDI 편곡
+
+<audio controls preload="none" aria-label="성탄의 주인공 전곡 듣기" src="/assets/2026-11-18/christmas-midi.mp3"></audio>
+
+![성탄의 주인공의 드럼, 보컬, 베이스, 피아노, 일렉기타 MIDI 트랙](./2026-11-18/christmas-midi-tracks.png)
