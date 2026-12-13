@@ -5,6 +5,14 @@ categories: [ai, dev-tools]
 ---
 밴드 합주에 쓸 악보가 필요했습니다. 저는 기타를 맡았고, 함께 연주할 드럼·베이스·피아노 악보도 있어야 했습니다. 원곡과 MR, 참고 악보를 주면 AI가 악기별로 음을 따서 정리해줄 수 있지 않을까 싶었습니다.
 
+> 귀가 심심하시다면 아마추어의 연주를 들으면서 읽어주세요. :)
+>
+> <audio controls preload="none" aria-label="성탄의 주인공 전곡 듣기" src="/assets/2026-11-18/christmas-midi.mp3"></audio>
+>
+> ![성탄의 주인공의 드럼, 보컬, 베이스, 피아노, 일렉기타 MIDI 트랙](./2026-11-18/christmas-midi-tracks.png)
+>
+>
+
 처음부터 완성 악보를 한 번에 만들기보다는, 전체 과정을 한 번 돌려 어떤 문제가 생기는지 먼저 확인하기로 했습니다. 그다음 음높이, 박자, 운지, 지면 배치처럼 문제를 나눠 고치려고 했습니다. 실제로 기타에는 손으로 잡을 수 없는 화음이 나왔고, MIDI에는 원곡에 없는 반복이 있었습니다. 글자를 키우면 가사가 겹치고, 운지 그림을 키우면 악보가 다섯 장으로 늘어나는 문제도 있었습니다.
 
 이 작업을 Claude와 Codex에게 나눠 맡기면서, 제가 고쳐달라고 한 내용을 [band-score 스킬](https://github.com/urunimi/skills/tree/main/skills/band-score)에 모았습니다. 마지막에는 **완성한 악보를 다시 만들게 하는 실험을 다섯 번 돌려, 지침을 더 길게 쓰지 않고도 결과가 나아지는지** 확인했습니다.
@@ -174,9 +182,3 @@ Claude가 만든 것은 Codex가, Codex가 만든 것은 Claude가 검토하게 
 그래도 이번에는 무엇을 스킬에 남겨야 하는지 조금 더 분명해졌습니다. “정확하게”, “자연스럽게”, “연주 가능하게”라는 수치로 평가하기 모호한 말들은 회차를 거듭할수록 사라지고 기타 음높이와 시작 시각, 음 길이, 악보 기호를 확정본과 대조해 지침을 고친 결과를 확인했습니다.
 
 스킬과 이번 개선 내용은 [저장소](https://github.com/urunimi/skills/tree/main/skills/band-score)와 [개선 PR](https://github.com/urunimi/skills/pull/3)에 공개했습니다. 모델 실행 환경과 악보 도구가 필요하고, 불확실한 구간은 여전히 사람이 들어봐야 합니다. 대신 다음 곡에서는 같은 실수를 설명하는 데 쓰는 시간을 줄일 수 있기를 기대합니다.
-
-## MIDI 편곡
-
-<audio controls preload="none" aria-label="성탄의 주인공 전곡 듣기" src="/assets/2026-11-18/christmas-midi.mp3"></audio>
-
-![성탄의 주인공의 드럼, 보컬, 베이스, 피아노, 일렉기타 MIDI 트랙](./2026-11-18/christmas-midi-tracks.png)
